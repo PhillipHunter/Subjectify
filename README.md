@@ -1,3 +1,6 @@
+> **Warning**
+> I am no longer maintaining this, or any security updates for it.
+
 # Subjectify #
 ----------
 
